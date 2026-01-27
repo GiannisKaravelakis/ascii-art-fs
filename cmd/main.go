@@ -11,7 +11,7 @@ func main() {
 	var bannerFlag string
 	var argument string
 
-	if len(os.Args) > 3 && len(os.Args) < 2 {
+	if len(os.Args) > 3 || len(os.Args) < 2 {
 		fmt.Println("Usage: go run ./cmd [STRING] [BANNER] \n\nEX: go run ./cmd something standard")
 		os.Exit(1)
 	} else if len(os.Args) == 3 {
