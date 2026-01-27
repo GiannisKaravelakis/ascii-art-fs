@@ -26,6 +26,7 @@ func main() {
 			argument = os.Args[1]
 		} else {
 			fmt.Println("Usage: go run ./cmd [STRING] [BANNER] \n\nEX: go run ./cmd something standard")
+			fmt.Println("\nThe acceptable banner options are: standard, shadow or thinkertoy!")
 			os.Exit(2)
 		}
 	} else {
